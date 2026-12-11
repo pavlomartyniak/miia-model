@@ -9,6 +9,7 @@ import { EASE } from "@/lib/utils"
 
 const NAV = [
   { href: "/#runway", label: "Runway" },
+  { href: "/#digitals", label: "Digitals" },
   { href: "/#stats", label: "Stats" },
   { href: "/#contact", label: "Contact" },
 ]
