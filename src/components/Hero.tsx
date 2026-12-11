@@ -17,7 +17,7 @@ function Intro() {
         style={{ "--d": "0.15s" } as React.CSSProperties}
       >
         <span aria-hidden className="h-[7px] w-[7px] rounded-full bg-ink" />
-        Available for bookings · {model.season}
+        Available for bookings
       </p>
       <h1
         className="h-display anim-rise mt-6"
